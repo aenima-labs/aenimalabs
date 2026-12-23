@@ -24,7 +24,7 @@
 	<link rel="apple-touch-icon" href="apple-touch-icon.png?v=20260826">
 	<link rel="preload" href="assets/fonts/space-grotesk-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 	<link rel="preload" href="assets/fonts/dm-sans-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-	<link rel="stylesheet" href="styles.css?v=20261113">
+	<link rel="stylesheet" href="styles.css?v=20261223">
 	<!-- Consent Mode: analytics stays off until the visitor says yes (see consent.js).
      A returning visitor's yes is restored here, so the Google tag fires on Initialization. -->
 	<script>
@@ -75,9 +75,8 @@
 	<nav class="nav-links" aria-label="Sections">
 		<a href="#purpose">Purpose</a>
 		<a href="#ethics">Ethics</a>
-		<a href="#gates">The lab</a>
+		<a href="#open-source">Open source</a>
 		<a href="#kodama">Kodama</a>
-		<a href="#circumstances">Open source</a>
 		<a href="#team">Team</a>
 		<a class="nav-cta" href="#contact">Contact</a>
 	</nav>
@@ -89,11 +88,10 @@
 		<a href="#purpose"><span>01</span>Purpose</a>
 		<a href="#values"><span>02</span>Values</a>
 		<a href="#ethics"><span>03</span>Ethics</a>
-		<a href="#gates"><span>04</span>The lab</a>
+		<a href="#open-source"><span>04</span>Open source</a>
 		<a href="#kodama"><span>05</span>Kodama</a>
-		<a href="#circumstances"><span>06</span>Open source</a>
-		<a href="#team"><span>07</span>Team</a>
-		<a href="#contact"><span>08</span>Contact</a>
+		<a href="#team"><span>06</span>Team</a>
+		<a href="#contact"><span>07</span>Contact</a>
 	</nav>
 	<svg class="sheet-ae" aria-hidden="true"><use href="#ae"/></svg>
 </div>
@@ -109,20 +107,20 @@
 				<p class="eyebrow reveal"><span class="pulse-dot"></span>An R&amp;D laboratory</p>
 				<h1 id="hero-title" class="reveal">Exploring technology<br><span class="accent">for the future.</span></h1>
 				<p class="hero-sub reveal">Made for humans by humans.</p>
-				<p class="hero-lede reveal">We develop technology that serves all of mankind — responsibly, ethically, and with lasting positive impact. One mission at a time, held to the same standard.</p>
+				<p class="hero-lede reveal">We develop technology that serves all of mankind — responsibly, ethically, and with lasting positive impact. Open research, held to the same standard.</p>
 				<div class="hero-actions reveal">
 					<a class="btn btn-primary" href="#kodama">Meet Kodama</a>
 					<a class="btn btn-ghost" href="#purpose">Our mission</a>
 				</div>
 			</div>
 
-			<div class="orbit" role="group" aria-label="The lab and its missions: Kodama in validation; Alpha, Beta and Gamma still to start">
+			<div class="orbit" role="group" aria-label="The lab and its projects: Kodama, Circumstances and Science">
 				<div class="orbit-core">
 					<svg class="orbit-ae" aria-hidden="true"><use href="#ae"/></svg>
 				</div>
-				<div class="ring ring-1"><a class="planet planet-kodama" href="#kodama"><span class="tree-mask" aria-hidden="true"></span><span class="planet-label">Kodama<em>Validate</em></span></a></div>
-				<div class="ring ring-2"><span class="planet planet-soon"><span class="planet-label">Alpha<em>Climate</em></span></span></div>
-				<div class="ring ring-3"><span class="planet planet-soon planet-b"><span class="planet-label">Beta<em>Health</em></span></span><span class="planet planet-soon planet-c"><span class="planet-label">Gamma<em>Education</em></span></span></div>
+				<div class="ring ring-1"><a class="planet planet-kodama" href="#kodama" aria-label="Kodama, identity continuity"><span class="tree-mask" aria-hidden="true"></span><span class="planet-label">Kodama<em>Identity continuity</em></span></a></div>
+				<div class="ring ring-2"><a class="planet planet-soon" href="#circumstances" aria-label="Circumstances, agent testing"><span class="planet-label">Circumstances<em>Agent testing</em></span></a></div>
+				<div class="ring ring-3"><a class="planet planet-soon planet-b" href="#science" aria-label="Science, experiments"><span class="planet-label">Science<em>Experiments</em></span></a></div>
 			</div>
 		</div>
 		<a class="scroll-cue" href="#purpose" aria-label="Scroll to purpose"><span>Scroll</span><i></i></a>
@@ -147,8 +145,8 @@
 				</article>
 				<article class="purpose-card purpose-card-wide reveal">
 					<p class="label label-muted">What we are</p>
-					<p>An R&amp;D lab — not a venture studio, not a holding company. A laboratory where ideas are explored, validated, and — when ready — launched as independent ventures.</p>
-					<p class="purpose-punch">Projects graduate. <span>The lab endures.</span></p>
+					<p>An R&amp;D lab.</p>
+					<p class="purpose-punch">Ideas explored, tested <span>and shared in the open.</span></p>
 				</article>
 			</div>
 		</div>
@@ -211,52 +209,38 @@
 		</div>
 	</section>
 
-	<!-- ─── Gates ─── -->
-	<section id="gates" class="gates">
+	<!-- ─── Open source: Kodama, Circumstances, Science ─── -->
+	<section id="open-source" class="kodama">
 		<div class="wrap">
 			<div class="section-head reveal">
-				<p class="label">How the lab works</p>
-				<h2>Four gates. One standard.</h2>
-				<p class="lede-serif">Every project passes through the same sequence. Validation is the hardest gate. Nothing graduates without it.</p>
+				<p class="label">Open source</p>
+				<h2>Everything, in the open.</h2>
+				<p class="lede-serif">Kodama, Circumstances and our experiments are on GitHub, to read, run and build on.</p>
 			</div>
-			<div class="track reveal" style="--progress: 37.5%">
-				<div class="track-rail"><span class="track-fill"></span><span class="track-marker"><span class="tree-mask" aria-hidden="true"></span>Kodama is here</span></div>
-				<ol class="gate-list">
-					<li class="gate gate-done"><span class="gate-dot"></span><h3>Explore</h3><p>Is there a real human problem worth solving? Is there a credible mechanism to solve it?</p></li>
-					<li class="gate gate-active"><span class="gate-dot"></span><h3>Validate</h3><p>Do customers exist, will they pay, and can we serve them sustainably? Kill criteria set before we start.</p></li>
-					<li class="gate"><span class="gate-dot"></span><h3>Build</h3><p>Construct the full product and organisation. Only after validation confirms a credible path to value.</p></li>
-					<li class="gate"><span class="gate-dot"></span><h3>Launch</h3><p>Graduate as an independent venture under the Æ umbrella. The lab's stake, reputation, and standards travel with it.</p></li>
-				</ol>
-			</div>
-		</div>
-	</section>
-
-	<!-- ─── Kodama ─── -->
-	<section id="kodama" class="kodama">
-		<div class="wrap">
-			<div class="kodama-panel reveal">
+			<div class="kodama-panel reveal" id="kodama">
 				<div class="kodama-art" aria-hidden="true">
 					<span class="tree-mask kodama-tree"></span>
 					<canvas class="kodama-dust"></canvas>
 				</div>
 				<div class="kodama-copy">
-					<p class="label label-gold">First mission — active</p>
+					<p class="label label-gold">First mission, open-sourced</p>
 					<h2 class="kodama-title">Kodama</h2>
-					<p class="kodama-sub">an Ænima Labs venture</p>
+					<p class="kodama-sub">an Ænima Labs project</p>
 					<p class="kodama-tagline">A trusted friend who carries your story.</p>
 					<p><strong>Kodama is an identity continuity service.</strong> It allows donors, after they die or retire, to pass their knowledge and decision-making to the heirs they designate — through a living AI guide built from their own memories, experiences and judgement.</p>
 					<p>The guide is not an impersonation. It is a trusted friend of the donor that speaks <em>about</em> them, from their own words and with sources. The donor authors their own continuity; their heirs receive the right to access — and the right to refuse.</p>
 					<p class="kodama-etym"><em>Kodama</em> (木霊) is the Japanese word for a spirit that dwells in an ancient tree, and for the echo it sends back through the forest. Rooted and patient. Present without possessing.</p>
 					<ul class="chips">
-						<li>Lifetime consent</li><li>No advertising ever</li><li>Named clinical advisory board</li><li>No therapeutic claims</li><li>Adults only</li><li>Designed retirement</li>
+						<li>Lifetime consent</li><li>No advertising ever</li><li>No therapeutic claims</li><li>Adults only</li><li>Designed retirement</li>
 					</ul>
 					<div class="kodama-foot">
 						<ul class="kodama-status">
 							<li><span class="sdot sdot-live"></span>Working prototype ready</li>
+							<li><span class="sdot sdot-live"></span>Source code on GitHub, under Apache-2.0</li>
 						</ul>
 						<div class="kodama-actions">
 							<a class="btn btn-gold" href="https://kodama.house">Visit kodama.house <span aria-hidden="true">→</span></a>
-							<a class="btn btn-ghost-gold" href="https://kodama.house/#register">Register interest</a>
+							<a class="btn btn-ghost-gold" href="https://github.com/aenima-labs/kodama">View on GitHub</a>
 						</div>
 					</div>
 				</div>
@@ -284,39 +268,25 @@
 					<p class="oss-trial-foot"><span></span><span></span><span></span>pass^3 1.00 · sealed · verifiable</p>
 				</div>
 			</div>
-		</div>
-	</section>
 
-	<!-- ─── Portfolio ─── -->
-	<section class="portfolio">
-		<div class="wrap">
-			<div class="section-head reveal">
-				<p class="label">Portfolio</p>
-				<h2>What comes next.</h2>
-				<p class="lede-serif">One mission is active. The others stay deliberately unstarted until it clears its gate.</p>
-			</div>
-			<div class="portfolio-grid">
-				<a class="mission mission-active reveal" href="https://kodama.house">
-					<span class="mission-status"><span class="sdot sdot-live"></span>Active · Validate</span>
-					<h3>Kodama</h3>
-					<p>Identity continuity: a living AI guide that passes a person's knowledge and judgement on to the heirs they choose.</p>
-					<span class="mission-go" aria-hidden="true">→</span>
-				</a>
-				<article class="mission reveal">
-					<span class="mission-status">Future · Scoping</span>
-					<h3>Project Alpha</h3>
-					<p>Climate &amp; sustainability. The planetary stakes are not abstract. We intend to build in them.</p>
-				</article>
-				<article class="mission reveal">
-					<span class="mission-status">Future · Scoping</span>
-					<h3>Project Beta</h3>
-					<p>Health &amp; wellbeing. The boundary between care and technology is the most consequential design problem of the decade.</p>
-				</article>
-				<article class="mission reveal">
-					<span class="mission-status">Future · Scoping</span>
-					<h3>Project Gamma</h3>
-					<p>Education &amp; knowledge access. A generation inherits a world shaped by decisions they were not invited to make.</p>
-				</article>
+			<div class="oss-panel reveal" id="science">
+				<div class="oss-copy">
+					<p class="label label-copper">Open research · from the lab</p>
+					<h2 class="oss-title">Science</h2>
+					<p class="oss-tagline">Design before data. Negative results are results.</p>
+					<p>Our experiments on memory, voice and persona in AI agents, worked on in public. The design is committed before the first trial, and data, code and results follow in the same repository, so anyone can check them and run them again.</p>
+					<div class="oss-actions">
+						<a class="btn btn-primary" href="https://github.com/aenima-labs/science">Read the experiments <span aria-hidden="true">→</span></a>
+					</div>
+				</div>
+				<div class="oss-trial oss-questions">
+					<div class="oss-trial-head" aria-hidden="true"><i></i><i></i><i></i><span>science/experiments</span></div>
+					<dl>
+						<div><dt>Stale but on Time</dt><dd>What does it cost a voice agent to never wait for slow memory recall?</dd></div>
+						<div><dt>Search ablation</dt><dd>Does each leg of Kodama's memory search earn its place?</dd></div>
+						<div><dt>Persona steering</dt><dd>Can Kodama stay itself while it portrays someone whose personality changes across a life?</dd></div>
+					</dl>
+				</div>
 			</div>
 		</div>
 	</section>
@@ -366,9 +336,8 @@
 		<div class="wrap contact-inner reveal">
 			<p class="label">Contact</p>
 			<h2>Stay in touch.</h2>
-			<p class="lede-serif">We’re a small team and we read every message. For partnerships, research collaborations, or to be among the first to hear about Kodama:</p>
+			<p class="lede-serif">For questions about Kodama, Circumstances or our experiments, or if you would like to contribute. We read every message.</p>
 			<a class="btn btn-primary btn-lg" href="mailto:hello@aenimalabs.com?subject=%C3%86nima%20Labs">hello@aenimalabs.com</a>
-			<p class="contact-slush">At <strong>Slush 2026</strong> in Helsinki? Come find us for a live Kodama demo.</p>
 		</div>
 	</section>
 
@@ -386,6 +355,8 @@
 		<nav class="footer-links" aria-label="Family">
 			<a href="https://kodama.house">Kodama</a>
 			<a href="https://circumstances.aenimalabs.com/">Circumstances</a>
+			<a href="https://github.com/aenima-labs/science">Science</a>
+			<a href="https://github.com/aenima-labs">GitHub</a>
 			<a href="https://chernov.io">Chernov Consulting</a>
 			<a href="mailto:hello@aenimalabs.com">hello@aenimalabs.com</a>
 			<a href="/privacy.html">Privacy</a>
