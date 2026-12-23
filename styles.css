@@ -333,7 +333,7 @@ h2 {
 .hero-lede { max-width: 520px; color: var(--on-dark); font-size: 17px; margin-bottom: 36px; }
 .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
 
-/* Orbit: the lab at the centre, missions in orbit */
+/* Orbit: the lab at the centre, projects in orbit */
 .orbit { position: relative; width: min(540px, 100%); aspect-ratio: 1; justify-self: end; }
 .orbit-core {
 	position: absolute;
@@ -365,7 +365,6 @@ h2 {
 .ring-2 .planet { animation-direction: normal; }
 .planet-soon { background: var(--navy); border: 1px solid rgba(245, 243, 239, .45); width: 14px; height: 14px; margin: -7px 0 0 -7px; }
 .planet-b { top: 85%; left: 15%; }
-.planet-c { top: 50%; left: 100%; }
 .planet-kodama {
 	width: 64px;
 	height: 64px;
@@ -394,7 +393,7 @@ h2 {
 
 /* ─── Sections ─── */
 section { position: relative; }
-.purpose, .values, .manifesto, .ethics, .gates, .kodama, .portfolio, .team, .contact { padding: clamp(84px, 10vw, 140px) 0; }
+.purpose, .values, .manifesto, .ethics, .kodama, .team, .contact { padding: clamp(84px, 10vw, 140px) 0; }
 
 /* Purpose */
 .purpose-head { max-width: 760px; margin-bottom: 56px; }
@@ -443,46 +442,12 @@ section { position: relative; }
 .ethic h3 { font: 600 22px/1.2 var(--display); margin: 26px 0 10px; letter-spacing: -.01em; }
 .ethic p { margin: 0; color: #4A4A5E; }
 
-/* Gates */
-.gates { background: var(--navy-deep); color: var(--white); }
-.gates .label { color: var(--sage-light); }
-.gates .lede-serif { color: var(--on-dark-faint); }
-.track { --progress: 37.5%; margin-top: 96px; }
-.track-rail { position: relative; height: 2px; background: var(--line-dark); margin: 0 12.5% 0 0; border-radius: 2px; }
-.track-fill { position: absolute; inset: 0 auto 0 0; width: 0; background: linear-gradient(90deg, var(--sage), var(--gold)); border-radius: 2px; transition: width 1.6s .3s var(--ease); }
-.track.is-in .track-fill { width: calc(var(--progress) / .875); }
-.track-marker {
-	position: absolute;
-	top: -58px;
-	left: calc(var(--progress) / .875);
-	translate: -50% 0;
-	display: inline-flex;
-	align-items: center;
-	gap: 8px;
-	padding: 7px 14px 7px 8px;
-	border-radius: 999px;
-	background: var(--forest-deep);
-	border: 1px solid rgba(201, 162, 78, .55);
-	color: var(--gold-pale);
-	font: 600 12px/1 var(--display);
-	letter-spacing: .06em;
-	white-space: nowrap;
-	opacity: 0;
-	transition: opacity .6s 1.4s;
-}
-.track.is-in .track-marker { opacity: 1; }
-.track-marker .tree-mask { width: 24px; }
-.gate-list { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; margin-top: -7px; }
-.gate-dot { display: block; width: 14px; height: 14px; border-radius: 50%; background: var(--navy-deep); border: 2px solid rgba(245, 243, 239, .3); margin-bottom: 28px; }
-.gate-done .gate-dot { background: var(--sage); border-color: var(--sage); }
-.gate-active .gate-dot { background: var(--gold); border-color: var(--gold); box-shadow: 0 0 0 6px rgba(201, 162, 78, .18); }
-.gate h3 { font: 600 26px/1.1 var(--display); margin-bottom: 12px; }
-.gate p { color: var(--on-dark); margin: 0; font-size: 15px; }
-.gate:not(.gate-done):not(.gate-active) h3 { color: var(--on-dark); }
-
 /* Kodama */
-.kodama { background: var(--navy-deep); padding-top: 0; }
+.kodama { background: var(--navy-deep); color: var(--white); }
+.kodama .section-head .label { color: var(--sage-light); }
+.kodama .section-head .lede-serif { color: var(--on-dark-faint); }
 .kodama-panel {
+	scroll-margin-top: 96px;
 	position: relative;
 	display: grid;
 	grid-template-columns: 1fr 1.15fr;
@@ -513,19 +478,6 @@ section { position: relative; }
 @keyframes pingGold { 0% { box-shadow: 0 0 0 0 rgba(201, 162, 78, .6); } 70%, 100% { box-shadow: 0 0 0 9px rgba(201, 162, 78, 0); } }
 .kodama-actions { display: flex; gap: 12px; flex-wrap: wrap; }
 
-/* Portfolio */
-.portfolio-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
-.mission { position: relative; padding: 32px 28px 36px; border-radius: 22px; border: 1px dashed rgba(26, 26, 46, .22); color: #4A4A5E; text-decoration: none; display: block; transition: transform .3s var(--ease), border-color .3s; }
-.mission h3 { font: 600 24px/1.15 var(--display); color: var(--navy); margin: 22px 0 10px; }
-.mission p { margin: 0; font-size: 15px; }
-.mission-status { display: inline-flex; align-items: center; gap: 8px; font: 500 11px/1 var(--display); letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
-.mission-active { background: var(--forest-deep); border: 1px solid rgba(201, 162, 78, .35); color: rgba(244, 237, 224, .72); }
-.mission-active h3 { color: #F4EDE0; font-family: "Cinzel", var(--serif); font-weight: 500; letter-spacing: .12em; text-transform: uppercase; }
-.mission-active .mission-status { color: var(--gold); }
-.mission-active:hover { transform: translateY(-4px); }
-.mission-go { position: absolute; right: 26px; top: 26px; color: var(--gold); font-size: 20px; transition: transform .3s var(--ease); }
-.mission-active:hover .mission-go { transform: translateX(4px); }
-
 /* Team */
 .team { background: var(--gray); }
 .team-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
@@ -551,8 +503,6 @@ section { position: relative; }
 .contact-inner { position: relative; max-width: 720px; }
 .contact .label { color: var(--sage-light); }
 .contact .lede-serif { color: var(--on-dark); margin-bottom: 36px; }
-.contact-slush { margin: 32px 0 0; font-size: 15px; color: var(--on-dark-faint); }
-.contact-slush strong { color: var(--copper); }
 
 /* Footer */
 .footer { background: var(--ink); color: var(--on-dark-faint); padding: 44px 0; font-size: 14px; }
@@ -579,7 +529,6 @@ section { position: relative; }
 	.values-grid { grid-template-columns: 1fr; gap: 32px; }
 	.values-intro { position: static; }
 	.ethics-grid { grid-template-columns: 1fr 1fr; }
-	.portfolio-grid { grid-template-columns: 1fr 1fr; }
 	.kodama-panel { grid-template-columns: 1fr; }
 	.kodama-art { min-height: 380px; }
 	.purpose-card-wide { grid-template-columns: 1fr; }
@@ -589,18 +538,12 @@ section { position: relative; }
 	.wrap { width: calc(100% - 32px); }
 	.nav { padding: 14px 16px; }
 	.hero { padding: 100px 0 90px; }
-	.purpose-grid, .team-grid, .ethics-grid, .portfolio-grid { grid-template-columns: 1fr; }
+	.purpose-grid, .team-grid, .ethics-grid { grid-template-columns: 1fr; }
 	.purpose-card, .founder { padding: 28px 24px; }
 	.values-list li { grid-template-columns: 44px 1fr; gap: 6px 16px; }
 	.values-list p { grid-column: 2; }
 	.declarations li { grid-template-columns: 44px 1fr; gap: 8px 16px; padding: 28px 0; }
 	.declarations p { grid-column: 2; }
-	.track { margin-top: 0; }
-	.track-rail { display: none; }
-	.gate-list { grid-template-columns: 1fr; gap: 0; margin: 0; border-left: 2px solid var(--line-dark); padding-left: 24px; }
-	.gate { position: relative; padding-bottom: 32px; }
-	.gate-dot { position: absolute; left: -32px; top: 6px; margin: 0; }
-	.gate-active h3::after { content: "Kodama is here"; display: inline-block; margin-left: 12px; vertical-align: middle; padding: 5px 10px; border-radius: 999px; border: 1px solid rgba(201, 162, 78, .55); color: var(--gold-pale); font: 600 11px/1 var(--display); letter-spacing: .06em; }
 	.planet-label { display: none; }
 	.planet-kodama .planet-label { display: block; left: 50%; top: calc(100% + 8px); translate: -50% 0; text-align: center; }
 	.kodama-art { min-height: 300px; }
@@ -611,7 +554,7 @@ section { position: relative; }
 }
 /* Touch screens have no hover; don't leave cards lifted after a tap */
 @media (hover: none) {
-	.btn:hover, .ethic:hover, .mission-active:hover { transform: none; }
+	.btn:hover, .ethic:hover { transform: none; }
 	.values-list li:hover { padding-left: 0; }
 }
 /* ─── Cookie consent (consent.js) ─── */
@@ -667,10 +610,12 @@ section { position: relative; }
 .oss-trial-foot { display: flex; align-items: center; gap: 6px; margin: 0; padding: 14px 18px 18px; font-size: 13px; color: var(--on-dark-faint); }
 .oss-trial-foot span { width: 12px; height: 12px; border-radius: 3px; background: #6CC7A0; }
 .oss-trial-foot span:last-of-type { margin-right: 8px; }
+.oss-questions dl { gap: 20px; }
+.oss-questions dl div { grid-template-columns: minmax(0, 1fr); gap: 4px; }
 @media (max-width: 980px) {
 	.oss-panel { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 760px) {
 	.oss-panel { border-radius: 24px; }
-	.oss-trial dl div { grid-template-columns: 64px minmax(0, 1fr); }
+	.oss-trial:not(.oss-questions) dl div { grid-template-columns: 64px minmax(0, 1fr); }
 }
